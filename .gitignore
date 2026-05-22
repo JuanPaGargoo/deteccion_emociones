@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.python-version
+
+# Configuracion sensible
+.env
+.env.local
+
+# Dataset (publico, descargar de Kaggle)
+data/fer2013/*.csv
+data/fer2013/*.zip
+data/ckplus/*
+
+# Modelos entrenados (~50 MB, regenerar con Colab)
+models/*.h5
+models/*.keras
+
+# Capturas y logs
+capturas/
+install_log.txt
+install_pyqt.log
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.egg-info/
+build/
+dist/

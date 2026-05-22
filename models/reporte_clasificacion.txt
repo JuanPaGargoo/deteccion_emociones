@@ -1,0 +1,21 @@
+Reporte de clasificacion - CNN tipo VGG mini sobre FER-2013
+Test set: 3,589 imagenes (Private Test split)
+Generado tras 80 epocas con EarlyStopping (mejor val_accuracy preservado)
+
+              precision    recall  f1-score   support
+
+       Enojo      0.608     0.648     0.627       491
+        Asco      0.700     0.764     0.730        55
+       Miedo      0.608     0.388     0.474       528
+     Alegria      0.911     0.867     0.889       879
+    Tristeza      0.567     0.544     0.555       594
+    Sorpresa      0.757     0.808     0.781       416
+     Neutral      0.592     0.775     0.671       626
+
+    accuracy                          0.688      3589
+   macro avg      0.678     0.685     0.675      3589
+weighted avg      0.691     0.688     0.684      3589
+
+Test accuracy global: 68.85%
+Linea base humana en FER-2013 (Goodfellow et al., 2013): ~65.5%
+Estado del arte red unica (Khaireddin y Chen, 2021): 73.28%
